@@ -1,6 +1,19 @@
 @Api.Ordenes_HostAddress = http://localhost:5260
 
-GET {{Api.Ordenes_HostAddress}}/weatherforecast/
+### Crear un Producto (POST)
+POST {{Api.Ordenes_HostAddress}}/api/productos
+Content-Type: application/json
+Accept: application/json
+
+{
+  "nombre": "Laptop Gamer",
+  "cantidad": 5
+}
+
+###
+
+### Obtener un Producto (GET)
+GET {{Api.Ordenes_HostAddress}}/api/productos/1
 Accept: application/json
 
 ###
