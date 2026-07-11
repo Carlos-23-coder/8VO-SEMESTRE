@@ -38,7 +38,8 @@ public class GetProductoEndpoint : Endpoint<GetProductoRequest, CrearProductoRes
         {
             Id = producto.Id,
             Nombre = producto.Nombre,
-            Cantidad = producto.Cantidad
+            Cantidad = producto.Cantidad,
+            Estado = producto.Estado
         };
 
         await HttpContext.Response.SendAsync(response, cancellation: ct);

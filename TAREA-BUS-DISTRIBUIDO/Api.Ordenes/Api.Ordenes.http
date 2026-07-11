@@ -6,14 +6,14 @@ Content-Type: application/json
 Accept: application/json
 
 {
-  "nombre": "Laptop Gamer",
-  "cantidad": 5
+  "nombre": "Laptop Gamer 30",
+  "cantidad": 10
 }
 
 ###
 
 ### Obtener un Producto (GET)
-GET {{Api.Ordenes_HostAddress}}/api/productos/1
+GET {{Api.Ordenes_HostAddress}}/api/productos/2
 Accept: application/json
 
 ###
