@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Api.Facturacion/Api.Facturacion.csproj" />
+  <Project Path="Api.Ordenes/Api.Ordenes.csproj" />
+  <Project Path="TAREA-BUS-DISTRIBUIDO.AppHost/TAREA-BUS-DISTRIBUIDO.AppHost.csproj" />
+</Solution>
